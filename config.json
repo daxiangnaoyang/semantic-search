@@ -1,0 +1,15 @@
+{
+  "defaultAgents": ["dajia", "manager", "creator"],
+  "maxResults": 10,
+  "minScore": 0.6,
+  "enableHighlight": true,
+  "contextLength": 200,
+  "cacheEnabled": true,
+  "cacheTTL": 3600,
+  "outputFormats": ["text", "json", "markdown"],
+  "searchOptions": {
+    "caseSensitive": false,
+    "wholeWord": false,
+    "regex": false
+  }
+}

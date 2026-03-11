@@ -1,0 +1,104 @@
+{
+  "name": "semantic-search",
+  "version": "1.0.0",
+  "description": "语义检索skill，提供跨agent的智能记忆搜索功能",
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "homepage": "https://github.com/openclaw/skills/semantic-search",
+  "keywords": [
+    "search",
+    "memory",
+    "semantic",
+    "retrieval",
+    "knowledge-base",
+    "cross-agent",
+    "vector-search",
+    "embeddings",
+    "openclaw"
+  ],
+  "openclaw": {
+    "emoji": "🔍",
+    "category": "productivity",
+    "requires": {
+      "bins": ["pwsh", "openclaw"],
+      "openclaw_version": ">=2026.3.0"
+    },
+    "triggers": [
+      "搜索记忆",
+      "查找历史",
+      "语义搜索",
+      "搜索文档",
+      "检索内容",
+      "查找讨论",
+      "cross-agent search",
+      "memory search",
+      "semantic search",
+      "search memory",
+      "find in memory"
+    ]
+  },
+  "sbom": {
+    "files": [
+      {
+        "path": "SKILL.md",
+        "required": true,
+        "description": "Skill文档和说明"
+      },
+      {
+        "path": "skill.json",
+        "required": true,
+        "description": "Skill元数据配置"
+      },
+      {
+        "path": "scripts/search-memory.ps1",
+        "required": true,
+        "description": "主要搜索脚本"
+      },
+      {
+        "path": "scripts/index-memory.ps1",
+        "required": true,
+        "description": "索引管理脚本"
+      },
+      {
+        "path": "scripts/cross-agent-search.ps1",
+        "required": false,
+        "description": "跨agent搜索脚本"
+      },
+      {
+        "path": "scripts/semantic-search.ps1",
+        "required": true,
+        "description": "主入口脚本"
+      },
+      {
+        "path": "config.json",
+        "required": false,
+        "description": "可选配置文件"
+      }
+    ]
+  },
+  "capabilities": [
+    "语义向量搜索",
+    "关键词全文搜索",
+    "跨Agent聚合搜索",
+    "智能过滤和排序",
+    "结果高亮和摘要",
+    "索引管理",
+    "多种输出格式"
+  ],
+  "config": {
+    "defaultAgents": ["dajia", "manager", "creator"],
+    "maxResults": 10,
+    "minScore": 0.6,
+    "enableHighlight": true,
+    "contextLength": 200,
+    "cacheEnabled": true,
+    "cacheTTL": 3600
+  },
+  "install": {
+    "post_install": [
+      "echo '✅ semantic-search skill 安装完成'",
+      "echo '📚 使用方法: semantic-search <query>'",
+      "echo '🔍 查看帮助: semantic-search --help'"
+    ]
+  }
+}

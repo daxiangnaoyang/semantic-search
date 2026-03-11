@@ -1,0 +1,40 @@
+# PowerShell modules
+*.psm1
+
+# Test files
+*.tests.ps1
+*.test.ps1
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build outputs
+dist/
+build/
+
+# Node modules (if any)
+node_modules/
+
+# Sensitive data
+*.env
+*.secret
+*.key
+credentials.json
+
+# Cache
+.cache/
+*.cache
